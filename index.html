@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KirVape | Premium Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#inquire">Inquire</a>
+                <a href="#">Cart(0)</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home">
+        <div class="promo-banner">
+            <h1>40% OFF THIS WEEK!</h1>
+            <p>Grab your favorite flavors before they're gone.</p>
+            <h2> Login to Order!</h2>
+        </div>
+    </header>
+
+    <section id="shop" class="container">
+        <h2>Our Collection</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="vape/v1.png" alt="v1">
+                <h3>Blueberry Sour Raspberry</h3>
+                <p>₱550</p> <button class="add-cart" onclick="addToCart('Blueberry Sour Raspberry', 550)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="vape/v2.png" alt="v2">
+                <h3>Watermelon Ice</h3>
+                <p>₱450</p> <button class="add-cart" onclick="addToCart('Watermelon Ice', 450)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="vape/v3.png" alt="v3">
+                <h3>Mr Blue</h3>
+                <p>₱600</p> <button class="add-cart" onclick="addToCart('Mr Blue', 600)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="vape/v4.png" alt="v4">
+                <h3>Lemon and Lime</h3>
+                <p>₱500</p> <button class="add-cart" onclick="addToCart('Lemon and Lime', 500)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="vape/v5.png" alt="v5">
+                <h3>Strawberry Raspberry Cherry</h3>
+                <p>₱550</p> <button class="add-cart" onclick="addToCart('Strawberry Raspberry Cherry', 550)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="vape/v6.png" alt="v6">
+                <h3>Pink Lemonade</h3>
+                <p>₱500</p> <button class="add-cart" onclick="addToCart('Pink Lemonade', 500)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="receipt-section" class="container">
+        <hr style="border: 1px solid #333; margin-bottom: 50px;">
+        <h2>Your Digital Receipt</h2>
+        <div id="receipt-list" style="background: #222; padding: 20px; border-radius: 10px; margin: 20px auto; max-width: 500px; text-align: left;">
+            <p style="color: #888; text-align: center;">No items added yet.</p>
+        </div>
+        <div class="total-section">
+            <h3 style="font-size: 2rem;">Total: <span style="color: #ff4757;">₱<span id="total-price">0</span></span></h3>
+            <button onclick="checkout()" style="background: #2ed573; margin-top: 20px; width: 200px;">Checkout</button>
+        </div>
+    </section>
+
+    <section id="login-section" class="login-container">
+        <div class="login-box">
+            <h3>Member Login</h3>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button onclick="checkLogin()">Login</button>
+            <p id="login-msg"></p>
+        </div>
+    </section>
+
+    <footer id="inquire">
+        <div class="container">
+            <h2>Inquire Now</h2>
+            <p><strong>Landmark:</strong> Magalang, Pampanga</p>
+            <p><strong>Email:</strong> kirvape@email.com</p>
+            <p><strong>Facebook:</strong> facebook.com/KirVapeOfficial</p>
+            <p>2026 KirVape. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
